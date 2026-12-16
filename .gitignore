@@ -33,5 +33,5 @@ keys/
 deploy/gateway.yaml
 
 # Editor/IDE
-# .idea/
+.idea/
 # .vscode/
